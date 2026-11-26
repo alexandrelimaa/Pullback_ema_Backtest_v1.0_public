@@ -1,0 +1,7 @@
+*.csv
+/data
+/.idea
+__pycache__/
+*.pyc
+backtest_engine/outputs/
+simulation_engine.py
